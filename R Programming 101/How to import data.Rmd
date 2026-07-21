@@ -1,0 +1,11 @@
+---
+title: "How to import data from excel"
+output: html_document
+date: "2026-07-19"
+---
+
+```{r}
+library(readr)
+dat <- read_csv("D:/Leab - UNSW/OneDrive - UNSW/1. UNSW University/6. HDAT9800 - Visualization & Communication/Assessments/Assessment #2 - 9800/Relevant documents/dat.csv")
+View(dat)
+```

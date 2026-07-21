@@ -1,0 +1,29 @@
+---
+title: "Learning Coding"
+output: html_document
+date: "2026-07-17"
+---
+
+```{r}
+data()
+```
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+View(starwars)
+```
+
+```{r}
+starwars %>% 
+  select(gender, mass, height, species) %>% 
+  filter(species == "Human") %>% 
+  na.omit() %>% 
+  mutate(height = height / 100) %>% 
+  mutate(BMI = mass / height^2) %>% 
+  group_by(gender) %>% 
+  summarise(Average_BMI = mean(BMI)) 
+
+```

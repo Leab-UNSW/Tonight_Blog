@@ -1,0 +1,83 @@
+---
+title: "Recoding data"
+output: html_document
+date: "2026-07-20"
+---
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, height, mass, gender) %>% 
+  rename(weight = mass) %>% 
+  na.omit() %>% 
+  mutate(height = height / 100) %>% 
+  filter(gender == "masculine" | gender == "feminine") %>% 
+  mutate(gender = recode(gender, masculine = "m", feminine = "f")) %>% 
+  mutate(size = height > 1 & weight > 75, size = if_else(size == TRUE, "big", "small"))
+sw
+
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, height, mass, gender) %>% 
+  rename(weight = mass) %>% 
+  na.omit() %>% 
+  mutate(height = height / 100) %>% 
+  filter(gender == "masculine" | gender == "feminine") %>% 
+  mutate(gender= recode(gender, masculine = "m", feminine = "f")) %>% 
+  mutate(size = height > 1 & weight > 75, size = if_else(size == TRUE, "big", "small"))
+sw
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, height, mass, gender) %>% 
+  rename(weight = mass) %>% 
+  na.omit() %>% 
+  mutate(height = height / 100) %>% 
+  filter(gender == "masculine" | gender == "feminine") %>% 
+  mutate(gender = recode(gender, masculine = "m", feminine = "f")) %>% 
+  mutate(size = height > 1 & weight > 75, size = if_else(size == TRUE, "big", "small"))
+sw
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, height, mass, gender) %>% 
+  rename(weight = mass) %>% 
+  na.omit() %>% 
+  mutate(height = height / 100) %>% 
+  filter(gender == "masculine" | gender == "feminine") %>% 
+  mutate(gender = recode(gender, masculine = "m", feminine = "f")) %>% 
+  mutate(size = height > 1 & weight > 75, size = if_else(size == TRUE, "big", "small"))
+sw
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, height, mass, gender) %>% 
+  rename(weight = mass) %>% 
+  na.omit()%>% 
+  filter(gender == "masculine" | gender == "feminine") %>% 
+  mutate(height = height / 100) %>% 
+  mutate(gender = recode(gender, masculine = "m", feminine = "f")) %>% 
+  mutate(size = height > 1 & weight > 75, size = if_else(size == TRUE, "big", "small"))
+sw
+
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, height, mass, gender) %>% 
+  rename(weight = mass) %>% 
+  na.omit() %>% 
+  filter(gender == "masculine" | gender == "feminine") %>% 
+  mutate(height = height / 100) %>% 
+  mutate(gender = recode(gender, masculine = "M", feminine = "F")) %>% 
+  mutate(size = height > 1 & weight >75, size = if_else(size == TRUE, "BIG", "SMALL"))
+sw
+```

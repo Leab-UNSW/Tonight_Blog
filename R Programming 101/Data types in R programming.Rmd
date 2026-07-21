@@ -1,0 +1,71 @@
+---
+title: "Data types in R programming"
+output: html_document
+date: "2026-07-19"
+---
+
+```{r}
+library(readr)
+hdat9600_heart_rate <- read_csv("D:/Leab - UNSW/OneDrive - UNSW/1. UNSW University/5. HDAT9600 - Statistical Modelling I/ch2_linear model/hdat9600_heart_rate.csv")
+View(hdat9600_heart_rate)
+```
+
+```{r}
+str(hdat9600_heart_rate)
+```
+
+```{r}
+hdat9600_heart_rate$height <- as.factor(hdat9600_heart_rate$height)
+str(hdat9600_heart_rate)
+```
+
+```{r}
+hdat9600_heart_rate$age <- as.integer(hdat9600_heart_rate$age)
+str(hdat9600_heart_rate)
+```
+
+```{r}
+hdat9600_heart_rate$exer <- as.factor(hdat9600_heart_rate$exer)
+str(hdat9600_heart_rate)
+```
+
+```{r}
+levels(hdat9600_heart_rate$exer)
+```
+
+```{r}
+hdat9600_heart_rate$exer <- factor(hdat9600_heart_rate$height,
+                                   levels = c("never", "sometimes", "regularly"))
+```
+
+```{r}
+levels(hdat9600_heart_rate$exer)
+```
+
+```{r}
+hdat9600_heart_rate$age > 50
+```
+
+```{r}
+hdat9600_heart_rate$old <- hdat9600_heart_rate$age > 50
+str(hdat9600_heart_rate)
+```
+
+```{r}
+class(hdat9600_heart_rate$old)
+```
+
+```{r}
+# SUMMARY
+
+## key function used
+
+as.factor()
+as.integer()
+levels()
+factor(dataset, levels = ("A", "B", "C"))
+
+## create a new variable using logical 
+hdat9600_heart_rate$old <- hdat9600_heart_rate$age > 50
+class()
+```

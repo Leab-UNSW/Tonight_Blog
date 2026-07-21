@@ -1,0 +1,22 @@
+---
+title: "How to use R studio"
+output: html_document
+date: "2026-07-18"
+---
+
+```{r}
+shift + ctrl + 1 = zoom in code section
+shift + ctrl + 2 = zoom in console section
+shift + ctrl + 8 = zoom in environment section
+```
+
+```{r}
+# create an identifier to out of read.csv
+
+# plot
+## plot(my_data$Sex, my_data$Age) --> download the picture
+
+# Help
+## for any function that you are not sure about you can use "?function" 
+## example ?t.test
+```

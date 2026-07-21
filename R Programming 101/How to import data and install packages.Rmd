@@ -1,0 +1,56 @@
+---
+title: "How to import data and install packages"
+output: html_document
+date: "2026-07-18"
+---
+
+```{r}
+my_data <- read.csv("hdat9600_heart_rate.csv")
+```
+
+```{r}
+head(my_data)
+```
+
+```{r}
+tail(my_data)
+```
+
+```{r}
+View(my_data)
+```
+
+```{r}
+# first row and 3rd column
+my_data[1,3]
+
+```
+
+```{r}
+# all rows and 3rd column
+my_data[,3]
+```
+
+```{r}
+my_data$puls
+```
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+my_data %>% 
+  select(sex, age, smoker) %>% 
+  filter(age < 24) %>% 
+  arrange(age)
+
+```
+
+```{r}
+# call for the code chunk 
+ctrl + alt + i
+
+# call for %>% 
+ctrl + shift + m 
+```

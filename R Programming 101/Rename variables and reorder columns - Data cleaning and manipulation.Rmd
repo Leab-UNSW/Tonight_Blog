@@ -1,0 +1,39 @@
+---
+title: "Rename variables and reorder columns - Data cleaning and manipulation"
+output: html_document
+date: "2026-07-20"
+---
+
+```{r}
+library(tidyverse)
+```
+
+```{r}
+starwars
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, mass, height)  
+sw
+```
+
+```{r}
+sw <- starwars %>% 
+  select(name, mass, height) %>% 
+  rename(weight = mass)
+sw
+```
+
+```{r}
+
+# Key functions
+
+library(tidyverse)
+starwars
+
+# rename mass to weight
+sw <- starwars %>% 
+  select(name, mass, height) %>% 
+  rename(weight = mass)
+```
